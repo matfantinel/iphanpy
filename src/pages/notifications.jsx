@@ -429,7 +429,12 @@ function Notifications({ columnMode }) {
     loadNotifications(true);
   }, []);
   useEffect(() => {
-    if (reachStart) {
+    // iOS bounce at the top can flip reachStart rapidly; don't stack reloads (iphanpy#12)
+    if (
+      reachStart &&
+      uiState !== 'loading' &&
+      Date.now() - (states.notificationsLastFetchTime || 0) > 5000
+    ) {
       loadNotifications(true);
     }
   }, [reachStart]);
