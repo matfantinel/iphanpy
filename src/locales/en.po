@@ -153,7 +153,7 @@ msgstr "Go to account page"
 #: src/components/timeline.jsx:666
 #: src/components/timeline2.jsx:702
 #: src/pages/home.jsx:240
-#: src/pages/notifications.jsx:1081
+#: src/pages/notifications.jsx:1076
 #: src/pages/status.jsx:1271
 #: src/pages/status.jsx:1747
 msgid "Try again"
@@ -325,7 +325,7 @@ msgstr "View post stats"
 #: src/pages/catchup.jsx:1734
 #: src/pages/filters.jsx:225
 #: src/pages/list.jsx:302
-#: src/pages/notifications.jsx:1125
+#: src/pages/notifications.jsx:1120
 #: src/pages/scheduled-posts.jsx:288
 #: src/pages/settings.jsx:101
 #: src/pages/status.jsx:1685
@@ -488,7 +488,7 @@ msgstr "Unlisted"
 #: src/components/quote-settings-sheet.jsx:92
 #: src/components/shortcuts-settings.jsx:742
 #: src/pages/filters.jsx:572
-#: src/pages/notifications.jsx:1197
+#: src/pages/notifications.jsx:1192
 msgid "Save"
 msgstr ""
 
@@ -570,7 +570,7 @@ msgstr "Add account"
 #: src/pages/followed-hashtags.jsx:41
 #: src/pages/home.jsx:55
 #: src/pages/home.jsx:63
-#: src/pages/notifications.jsx:754
+#: src/pages/notifications.jsx:749
 #: src/pages/scheduled-posts.jsx:74
 msgid "Home"
 msgstr ""
@@ -1070,7 +1070,7 @@ msgid "No featured profiles."
 msgstr "No featured profiles."
 
 #: src/components/follow-request-buttons.jsx:45
-#: src/pages/notifications.jsx:1181
+#: src/pages/notifications.jsx:1176
 msgid "Accept"
 msgstr ""
 
@@ -1079,7 +1079,7 @@ msgid "Reject"
 msgstr ""
 
 #: src/components/follow-request-buttons.jsx:79
-#: src/pages/notifications.jsx:1467
+#: src/pages/notifications.jsx:1462
 msgid "Accepted"
 msgstr ""
 
@@ -1100,7 +1100,7 @@ msgstr ""
 #: src/components/timeline.jsx:631
 #: src/pages/account-collections.jsx:234
 #: src/pages/list.jsx:321
-#: src/pages/notifications.jsx:1105
+#: src/pages/notifications.jsx:1100
 #: src/pages/search.jsx:553
 #: src/pages/status.jsx:1718
 msgid "Show more…"
@@ -1639,7 +1639,7 @@ msgstr ""
 #: src/pages/home.jsx:252
 #: src/pages/mentions.jsx:25
 #: src/pages/mentions.jsx:256
-#: src/pages/notifications.jsx:978
+#: src/pages/notifications.jsx:973
 #: src/pages/settings.jsx:1424
 #: src/pages/trending.jsx:384
 msgid "Mentions"
@@ -1652,7 +1652,7 @@ msgstr ""
 #: src/pages/home.jsx:95
 #: src/pages/home.jsx:207
 #: src/pages/notifications.jsx:146
-#: src/pages/notifications.jsx:758
+#: src/pages/notifications.jsx:753
 msgid "Notifications"
 msgstr ""
 
@@ -4297,113 +4297,113 @@ msgstr "Moderated accounts"
 msgid "Bot accounts"
 msgstr "Bot accounts"
 
-#: src/pages/notifications.jsx:772
-#: src/pages/notifications.jsx:1129
+#: src/pages/notifications.jsx:767
+#: src/pages/notifications.jsx:1124
 msgid "Notifications settings"
 msgstr ""
 
-#: src/pages/notifications.jsx:790
+#: src/pages/notifications.jsx:785
 msgid "New notifications"
 msgstr ""
 
 #. placeholder {0}: announcements.length
-#: src/pages/notifications.jsx:801
+#: src/pages/notifications.jsx:796
 msgid "{0, plural, one {Announcement} other {Announcements}}"
 msgstr ""
 
-#: src/pages/notifications.jsx:848
+#: src/pages/notifications.jsx:843
 #: src/pages/settings.jsx:1440
 msgid "Follow requests"
 msgstr ""
 
 #. placeholder {0}: followRequests.length
-#: src/pages/notifications.jsx:853
+#: src/pages/notifications.jsx:848
 msgid "{0, plural, one {# follow request} other {# follow requests}}"
 msgstr ""
 
 #. placeholder {0}: notificationsPolicy.summary.pendingRequestsCount
-#: src/pages/notifications.jsx:908
+#: src/pages/notifications.jsx:903
 msgid "{0, plural, one {Filtered notifications from # person} other {Filtered notifications from # people}}"
 msgstr ""
 
-#: src/pages/notifications.jsx:991
+#: src/pages/notifications.jsx:986
 msgid "Only mentions"
 msgstr ""
 
-#: src/pages/notifications.jsx:997
+#: src/pages/notifications.jsx:992
 msgid "Today"
 msgstr ""
 
-#: src/pages/notifications.jsx:1002
+#: src/pages/notifications.jsx:997
 msgid "You're all caught up."
 msgstr ""
 
-#: src/pages/notifications.jsx:1029
+#: src/pages/notifications.jsx:1024
 msgid "Yesterday"
 msgstr ""
 
-#: src/pages/notifications.jsx:1077
+#: src/pages/notifications.jsx:1072
 msgid "Unable to load notifications"
 msgstr ""
 
-#: src/pages/notifications.jsx:1160
+#: src/pages/notifications.jsx:1155
 msgid "Notifications settings updated"
 msgstr ""
 
-#: src/pages/notifications.jsx:1168
+#: src/pages/notifications.jsx:1163
 msgid "Filter notifications from:"
 msgstr "Filter notifications from:"
 
-#: src/pages/notifications.jsx:1184
+#: src/pages/notifications.jsx:1179
 msgid "Filter"
 msgstr ""
 
-#: src/pages/notifications.jsx:1187
+#: src/pages/notifications.jsx:1182
 msgid "Ignore"
 msgstr ""
 
 #. placeholder {0}: niceDateTime(updatedAtDate)
-#: src/pages/notifications.jsx:1260
+#: src/pages/notifications.jsx:1255
 msgid "Updated <0>{0}</0>"
 msgstr ""
 
 #. placeholder {0}: account.username
-#: src/pages/notifications.jsx:1328
+#: src/pages/notifications.jsx:1323
 msgid "View notifications from <0>@{0}</0>"
 msgstr ""
 
 #. placeholder {0}: account.username
-#: src/pages/notifications.jsx:1349
+#: src/pages/notifications.jsx:1344
 msgid "Notifications from <0>@{0}</0>"
 msgstr ""
 
 #. placeholder {0}: request.account.username
-#: src/pages/notifications.jsx:1418
+#: src/pages/notifications.jsx:1413
 msgid "Notifications from @{0} will not be filtered from now on."
 msgstr ""
 
-#: src/pages/notifications.jsx:1423
+#: src/pages/notifications.jsx:1418
 msgid "Unable to accept notification request"
 msgstr ""
 
-#: src/pages/notifications.jsx:1428
+#: src/pages/notifications.jsx:1423
 msgid "Allow"
 msgstr ""
 
 #. placeholder {0}: request.account.username
-#: src/pages/notifications.jsx:1449
+#: src/pages/notifications.jsx:1444
 msgid "Notifications from @{0} will not show up in Filtered notifications from now on."
 msgstr "Notifications from @{0} will not show up in Filtered notifications from now on."
 
-#: src/pages/notifications.jsx:1454
+#: src/pages/notifications.jsx:1449
 msgid "Unable to dismiss notification request"
 msgstr ""
 
-#: src/pages/notifications.jsx:1459
+#: src/pages/notifications.jsx:1454
 msgid "Dismiss"
 msgstr ""
 
-#: src/pages/notifications.jsx:1474
+#: src/pages/notifications.jsx:1469
 msgid "Dismissed"
 msgstr ""
 
