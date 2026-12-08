@@ -26,3 +26,7 @@ msgstr "Usar barra de separadores nativa"
 #: src/iphanpy-overrides/components/iphanpy-settings.jsx:84
 msgid "Experimental. Applies when shortcuts are shown as a tab bar."
 msgstr "Experimental. Aplica-se quando os atalhos são mostrados como barra de separadores."
+
+#: src/iphanpy-overrides/utils/request-guard-setup.js:13
+msgid "{minutes, plural, one {{host} is limiting requests. It should work again in # minute.} other {{host} is limiting requests. It should work again in # minutes.}}"
+msgstr "{minutes, plural, one {{host} está a limitar os pedidos. Deverá voltar a funcionar dentro de # minuto.} other {{host} está a limitar os pedidos. Deverá voltar a funcionar dentro de # minutos.}}"

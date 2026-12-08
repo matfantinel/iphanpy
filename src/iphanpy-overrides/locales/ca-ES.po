@@ -26,3 +26,7 @@ msgstr "Utilitza la barra de pestanyes nativa"
 #: src/iphanpy-overrides/components/iphanpy-settings.jsx:84
 msgid "Experimental. Applies when shortcuts are shown as a tab bar."
 msgstr "Experimental. S’aplica quan les dreceres es mostren com a barra de pestanyes."
+
+#: src/iphanpy-overrides/utils/request-guard-setup.js:13
+msgid "{minutes, plural, one {{host} is limiting requests. It should work again in # minute.} other {{host} is limiting requests. It should work again in # minutes.}}"
+msgstr "{minutes, plural, one {{host} està limitant les sol·licituds. Hauria de tornar a funcionar d’aquí a # minut.} other {{host} està limitant les sol·licituds. Hauria de tornar a funcionar d’aquí a # minuts.}}"

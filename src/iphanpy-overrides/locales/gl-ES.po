@@ -26,3 +26,7 @@ msgstr "Usar a barra de lapelas nativa"
 #: src/iphanpy-overrides/components/iphanpy-settings.jsx:84
 msgid "Experimental. Applies when shortcuts are shown as a tab bar."
 msgstr "Experimental. Aplícase cando os atallos se mostran como barra de lapelas."
+
+#: src/iphanpy-overrides/utils/request-guard-setup.js:13
+msgid "{minutes, plural, one {{host} is limiting requests. It should work again in # minute.} other {{host} is limiting requests. It should work again in # minutes.}}"
+msgstr "{minutes, plural, one {{host} está a limitar as solicitudes. Debería volver funcionar en # minuto.} other {{host} está a limitar as solicitudes. Debería volver funcionar en # minutos.}}"

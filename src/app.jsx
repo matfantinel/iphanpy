@@ -77,6 +77,7 @@ import { initSubscription } from './utils/push-notifications';
 import { setupLinkInterceptor } from './iphanpy-overrides/utils/open-link';
 import { setupStatusBarScroll } from './iphanpy-overrides/utils/status-bar-scroll';
 import { disableInputZoom } from './iphanpy-overrides/utils/disable-input-zoom';
+import { setupRequestGuard } from './iphanpy-overrides/utils/request-guard-setup';
 import states, { hideAllModals, initStates, statusKey } from './utils/states';
 import store from './utils/store';
 import {
@@ -86,6 +87,8 @@ import {
   getVapidKey,
   setCurrentAccountID,
 } from './utils/store-utils';
+
+setupRequestGuard();
 
 // Lazy load Sandbox component only in development
 const Sandbox =

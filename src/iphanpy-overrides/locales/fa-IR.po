@@ -26,3 +26,7 @@ msgstr "استفاده از نوار زبانهٔ بومی"
 #: src/iphanpy-overrides/components/iphanpy-settings.jsx:84
 msgid "Experimental. Applies when shortcuts are shown as a tab bar."
 msgstr "آزمایشی. وقتی میان‌برها به‌صورت نوار زبانه نمایش داده می‌شوند اعمال می‌شود."
+
+#: src/iphanpy-overrides/utils/request-guard-setup.js:13
+msgid "{minutes, plural, one {{host} is limiting requests. It should work again in # minute.} other {{host} is limiting requests. It should work again in # minutes.}}"
+msgstr "{minutes, plural, one {{host} درخواست‌ها را محدود کرده است. باید تا # دقیقهٔ دیگر دوباره کار کند.} other {{host} درخواست‌ها را محدود کرده است. باید تا # دقیقهٔ دیگر دوباره کار کند.}}"

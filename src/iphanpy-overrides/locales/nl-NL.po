@@ -26,3 +26,7 @@ msgstr "Native tabbalk gebruiken"
 #: src/iphanpy-overrides/components/iphanpy-settings.jsx:84
 msgid "Experimental. Applies when shortcuts are shown as a tab bar."
 msgstr "Experimenteel. Geldt wanneer snelkoppelingen als tabbalk worden getoond."
+
+#: src/iphanpy-overrides/utils/request-guard-setup.js:13
+msgid "{minutes, plural, one {{host} is limiting requests. It should work again in # minute.} other {{host} is limiting requests. It should work again in # minutes.}}"
+msgstr "{minutes, plural, one {{host} beperkt het aantal verzoeken. Over # minuut zou het weer moeten werken.} other {{host} beperkt het aantal verzoeken. Over # minuten zou het weer moeten werken.}}"

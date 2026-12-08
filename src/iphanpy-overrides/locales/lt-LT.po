@@ -26,3 +26,7 @@ msgstr "Naudoti vietinę skirtukų juostą"
 #: src/iphanpy-overrides/components/iphanpy-settings.jsx:84
 msgid "Experimental. Applies when shortcuts are shown as a tab bar."
 msgstr "Eksperimentinė. Taikoma, kai nuorodos rodomos kaip skirtukų juosta."
+
+#: src/iphanpy-overrides/utils/request-guard-setup.js:13
+msgid "{minutes, plural, one {{host} is limiting requests. It should work again in # minute.} other {{host} is limiting requests. It should work again in # minutes.}}"
+msgstr "{minutes, plural, one {{host} riboja užklausas. Vėl turėtų veikti po # minutės.} few {{host} riboja užklausas. Vėl turėtų veikti po # minučių.} many {{host} riboja užklausas. Vėl turėtų veikti po # minutės.} other {{host} riboja užklausas. Vėl turėtų veikti po # minučių.}}"

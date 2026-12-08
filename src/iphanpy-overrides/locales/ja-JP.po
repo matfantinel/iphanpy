@@ -26,3 +26,7 @@ msgstr "ネイティブのタブバーを使用"
 #: src/iphanpy-overrides/components/iphanpy-settings.jsx:84
 msgid "Experimental. Applies when shortcuts are shown as a tab bar."
 msgstr "試験的機能。ショートカットをタブバーとして表示している場合に適用されます。"
+
+#: src/iphanpy-overrides/utils/request-guard-setup.js:13
+msgid "{minutes, plural, one {{host} is limiting requests. It should work again in # minute.} other {{host} is limiting requests. It should work again in # minutes.}}"
+msgstr "{minutes, plural, other {{host} がリクエストを制限しています。# 分後に再び利用できるようになります。}}"

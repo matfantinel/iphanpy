@@ -26,3 +26,7 @@ msgstr "Uzi denaskan langetaron"
 #: src/iphanpy-overrides/components/iphanpy-settings.jsx:84
 msgid "Experimental. Applies when shortcuts are shown as a tab bar."
 msgstr "Eksperimenta. Validas kiam ŝparvojoj montriĝas kiel langetaro."
+
+#: src/iphanpy-overrides/utils/request-guard-setup.js:13
+msgid "{minutes, plural, one {{host} is limiting requests. It should work again in # minute.} other {{host} is limiting requests. It should work again in # minutes.}}"
+msgstr "{minutes, plural, one {{host} limigas petojn. Ĝi devus denove funkcii post # minuto.} other {{host} limigas petojn. Ĝi devus denove funkcii post # minutoj.}}"
